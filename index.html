@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ladd Web Design and Concepts | Custom Small Business Websites</title>
+    <style>
+        :root {
+            --bg-main: #0f141c;
+            --bg-card: #18202c;
+            --bg-card-hover: #1f2937;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --accent: #10b981;
+            --accent-hover: #059669;
+            --border-color: #263142;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: #0b0f15;
+            border-bottom: 1px solid var(--border-color);
+            padding: 18px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            max-width: 1050px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .brand {
+            font-size: 1.35em;
+            font-weight: 700;
+            color: var(--text-main);
+            text-decoration: none;
+            letter-spacing: 0.5px;
+        }
+
+        .brand span {
+            color: var(--accent);
+        }
+
+        nav a {
+            color: var(--text-muted);
+            text-decoration: none;
+            margin-left: 22px;
+            font-weight: 600;
+            font-size: 0.95em;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            max-width: 1050px;
+            margin: 0 auto;
+            padding: 70px 20px 60px 20px;
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.12);
+            color: var(--accent);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-size: 2.6em;
+            margin: 0 0 18px 0;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero p {
+            max-width: 680px;
+            margin: 0 auto 30px auto;
+            color: var(--text-muted);
+            font-size: 1.12em;
+        }
+
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #062118;
+            padding: 13px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1em;
+            transition: background-color 0.2s, transform 0.15s;
+            display: inline-block;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            color: #fff;
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+            padding: 13px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1em;
+            transition: border-color 0.2s, color 0.2s;
+            display: inline-block;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        /* Section Layout */
+        section {
+            max-width: 1050px;
+            margin: 0 auto;
+            padding: 50px 20px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 2em;
+            margin: 0 0 10px 0;
+        }
+
+        .section-title p {
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        /* Why Choose Us Grid */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 26px;
+            transition: border-color 0.2s;
+        }
+
+        .card:hover {
+            border-color: var(--accent);
+        }
+
+        .card h3 {
+            margin: 0 0 10px 0;
+            color: var(--accent);
+            font-size: 1.2em;
+        }
+
+        .card p {
+            margin: 0;
+            color: var(--text-muted);
+            font-size: 0.96em;
+        }
+
+        /* Featured Portfolio Spotlight */
+        .portfolio-box {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 32px;
+        }
+
+        .portfolio-info h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.5em;
+        }
+
+        .portfolio-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 15px 0 22px 0;
+        }
+
+        .tag {
+            background-color: #0f141c;
+            border: 1px solid var(--border-color);
+            color: var(--accent);
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.82em;
+            font-weight: 600;
+        }
+
+        /* Pricing Cards */
+        .price-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 30px 26px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .price-card.featured {
+            border: 2px solid var(--accent);
+            position: relative;
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -12px;
+            right: 20px;
+            background: var(--accent);
+            color: #062118;
+            font-size: 0.78em;
+            font-weight: 800;
+            padding: 3px 10px;
+            border-radius: 4px;
+            text-transform: uppercase;
+        }
+
+        .price {
+            font-size: 2em;
+            font-weight: 800;
+            color: var(--text-main);
+            margin: 12px 0;
+        }
+
+        .price span {
+            font-size: 0.45em;
+            color: var(--text-muted);
+            font-weight: normal;
+        }
+
+        .price-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 15px 0 25px 0;
+        }
+
+        .price-card li {
+            padding: 7px 0;
+            border-bottom: 1px solid var(--border-color);
+            color: var(--text-muted);
+            font-size: 0.95em;
+        }
+
+        .price-card li::before {
+            content: "✓ ";
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        /* Contact CTA Box */
+        .contact-cta {
+            background: linear-gradient(145deg, #18202c 0%, #111923 100%);
+            border: 1px solid var(--accent);
+            border-radius: 10px;
+            padding: 40px 25px;
+            text-align: center;
+        }
+
+        .contact-cta h2 {
+            margin: 0 0 12px 0;
+            font-size: 1.9em;
+        }
+
+        .contact-cta p {
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 20px auto;
+        }
+
+        .direct-contact-line {
+            color: var(--text-main);
+            font-weight: 600;
+            margin-bottom: 25px;
+            font-size: 1em;
+        }
+
+        .direct-contact-line a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .direct-contact-line a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0b0f15;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            padding: 25px 20px;
+            color: var(--text-muted);
+            font-size: 0.9em;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 650px) {
+            .nav-container {
+                justify-content: center;
+                text-align: center;
+            }
+            nav a {
+                margin: 0 10px;
+            }
+            .hero h1 {
+                font-size: 2em;
+            }
+            .portfolio-box {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand">Ladd <span>Web Design</span> &amp; Concepts</a>
+            <nav>
+                <a href="#advantages">Why Custom</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#packages">Packages</a>
+                <a href="contact.html">Get a Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="badge">Gallatin &amp; Middle Tennessee Small Business Web Development</div>
+        <h1>Fast, Custom Websites Built to <span>Grow Your Business</span></h1>
+        <p>No bloated templates. No expensive monthly platform fees. Ladd Web Design and Concepts builds sharp, mobile-ready websites for contractors, trades, and local businesses—complete with domain setup, intake forms, and zero-cost hosting options.</p>
+        <div class="btn-group">
+            <a href="contact.html" class="btn-primary">Request a Free Quote</a>
+            <a href="#portfolio" class="btn-secondary">See Recent Work</a>
+        </div>
+    </div>
+
+    <section id="advantages">
+        <div class="section-title">
+            <h2>Why Work With Ladd Web Design and Concepts?</h2>
+            <p>Built on a foundation of software development and cybersecurity best practices.</p>
+        </div>
+        <div class="grid-3">
+            <div class="card">
+                <h3>Zero Monthly Hosting Traps</h3>
+                <p>Stop paying $40–$100/month just to keep a basic site online. I deploy clean static architecture on enterprise-grade free hosting so your overhead stays near zero.</p>
+            </div>
+            <div class="card">
+                <h3>Mobile-First Speed</h3>
+                <p>Over 70% of local customers search from their phones. Every site is hand-tuned to load fast and scale cleanly on iPhones, Androids, tablets, and desktops.</p>
+            </div>
+            <div class="card">
+                <h3>Complete Turnkey Setup</h3>
+                <p>From connecting your GoDaddy domain and SSL security to embedding Google Maps, quote request forms, and job applications—everything is handled start to finish.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <div class="section-title">
+            <h2>Featured Client Project</h2>
+            <p>Real-world websites built for working companies.</p>
+        </div>
+        <div class="portfolio-box">
+            <div class="portfolio-info">
+                <span class="badge">Commercial Telecom &amp; Field Operations</span>
+                <h3>Elevated Telecom Services</h3>
+                <p style="color: var(--text-muted);">Designed and deployed a multi-page company website for a Nashville-based wireless tower construction and maintenance contractor. Built to showcase field capabilities, capture client inquiries, and accept online employment applications with resume uploads.</p>
+                <div class="portfolio-tags">
+                    <span class="tag">5-Page Custom Build</span>
+                    <span class="tag">Mobile Responsive</span>
+                    <span class="tag">Online Application Form</span>
+                    <span class="tag">Google Maps Integration</span>
+                    <span class="tag">Custom Domain &amp; SSL</span>
+                </div>
+                <a href="https://elevated-telecom.com" target="_blank" class="btn-secondary" style="padding: 10px 20px; font-size: 0.9em;">View Live Project &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="packages">
+        <div class="section-title">
+            <h2>Simple, Transparent Packages</h2>
+            <p>Straightforward pricing with no hidden surprises.</p>
+        </div>
+        <div class="grid-3">
+            <div class="price-card">
+                <div>
+                    <h3>Starter Landing Page</h3>
+                    <div class="price">$300 <span>one-time</span></div>
+                    <ul>
+                        <li>Single-page modern layout</li>
+                        <li>Mobile &amp; tablet responsive</li>
+                        <li>Click-to-call &amp; contact form</li>
+                        <li>Google Maps business pin</li>
+                        <li>Free hosting &amp; SSL setup</li>
+                    </ul>
+                </div>
+                <a href="contact.html" class="btn-secondary" style="text-align:center;">Choose Starter</a>
+            </div>
+
+            <div class="price-card featured">
+                <div class="popular-badge">Most Popular</div>
+                <div>
+                    <h3>Complete Business Site</h3>
+                    <div class="price">$600 <span>one-time</span></div>
+                    <ul>
+                        <li>Up to 5 custom pages</li>
+                        <li>Project / service photo showcase</li>
+                        <li>Custom lead &amp; job application forms</li>
+                        <li>Domain &amp; DNS setup (GoDaddy, etc.)</li>
+                        <li>Basic local SEO structure</li>
+                    </ul>
+                </div>
+                <a href="contact.html" class="btn-primary" style="text-align:center;">Get Started</a>
+            </div>
+
+            <div class="price-card">
+                <div>
+                    <h3>Site Care &amp; Updates</h3>
+                    <div class="price">$40 <span>/ month</span></div>
+                    <ul>
+                        <li>Unlimited text &amp; photo swaps</li>
+                        <li>New project gallery additions</li>
+                        <li>Form &amp; link monitoring</li>
+                        <li>Domain &amp; SSL renewal checks</li>
+                        <li>Priority local support</li>
+                    </ul>
+                </div>
+                <a href="contact.html" class="btn-secondary" style="text-align:center;">Add Care Plan</a>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="contact-cta">
+            <h2>Ready to Launch or Upgrade Your Website?</h2>
+            <p>Tell me a little about your business and what you need. I will put together a clear plan and quote—no pressure, no tech jargon.</p>
+            <div class="direct-contact-line">
+                Call or Text: <a href="tel:6153624755">(615) 362-4755</a> &nbsp;|&nbsp;
+                Email: <a href="mailto:Anthonyladd5150@Gmail.com">Anthonyladd5150@Gmail.com</a>
+            </div>
+            <div class="btn-group">
+                <a href="contact.html" class="btn-primary">Request a Free Quote</a>
+                <a href="mailto:Anthonyladd5150@Gmail.com?subject=Website%20Quote%20Request" class="btn-secondary">Send Direct Email</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>Ladd Web Design and Concepts</strong> &mdash; Gallatin, TN &nbsp;|&nbsp; <a href="tel:6153624755" style="color: var(--text-muted); text-decoration: none;">(615) 362-4755</a> &nbsp;|&nbsp; <a href="mailto:Anthonyladd5150@Gmail.com" style="color: var(--text-muted); text-decoration: none;">Anthonyladd5150@Gmail.com</a></p>
+        <p>&copy; 2026 Ladd Web Design and Concepts. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
