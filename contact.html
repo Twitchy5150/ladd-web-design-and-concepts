@@ -3,7 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact &amp; Quote Request | Ladd Web Design and Concepts</title>
+    <title>Free Website Mockup &amp; Quote | Ladd Web Design and Concepts</title>
+    <meta name="description" content="Request a free homepage mockup or website quote from Ladd Web Design and Concepts in Gallatin, Tennessee. Hand-coded sites for contractors, trades, and local businesses.">
+    <meta name="theme-color" content="#0f141c">
+    <link rel="canonical" href="https://twitchy5150.github.io/ladd-web-design-and-concepts/contact.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ladd Web Design and Concepts">
+    <meta property="og:title" content="Free Website Mockup &amp; Quote | Ladd Web Design and Concepts">
+    <meta property="og:description" content="Tell Ladd Web Design and Concepts about your business and request a free homepage mockup or clear website quote.">
+    <meta property="og:url" content="https://twitchy5150.github.io/ladd-web-design-and-concepts/contact.html">
     <style>
         :root {
             --bg-main: #0f141c;
@@ -161,9 +169,25 @@
                 height: 1020px;
             }
         }
+
+        /* Upgrade additions */
+        a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+        .announcement { background: var(--accent); color: #062118; text-align: center; font-weight: 800; padding: 10px 16px; }
+        .form-fallback { color: var(--text-muted); font-size: .95em; margin-top: 14px; }
+        .form-fallback a { color: var(--accent); font-weight: 700; }
+        .mobile-cta { display: none; }
+        @media (max-width: 650px) {
+            body { padding-bottom: 72px; }
+            .mobile-cta { display: grid; grid-template-columns: 1fr 1fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 200; background: rgba(11,15,21,.97); border-top: 1px solid var(--border-color); padding: 10px; gap: 10px; }
+            .mobile-cta a { text-align: center; text-decoration: none; font-weight: 900; padding: 13px 10px; border-radius: 6px; border: 1px solid var(--border-color); color: var(--text-main); }
+            .mobile-cta a:first-child { background: var(--accent); color: #062118; border-color: var(--accent); }
+        }
+        @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
     </style>
 </head>
 <body>
+
+    <div class="announcement">Now booking January website builds for Gallatin &amp; Middle Tennessee businesses</div>
 
     <header>
         <div class="nav-container">
@@ -172,25 +196,28 @@
                 <a href="index.html#advantages">Why Custom</a>
                 <a href="index.html#portfolio">Portfolio</a>
                 <a href="index.html#packages">Packages</a>
-                <a href="contact.html">Get a Quote</a>
+                <a href="index.html#process">Process</a>
+                <a href="index.html#faq">FAQ</a>
+                <a href="contact.html">Free Mockup</a>
             </nav>
         </div>
     </header>
 
     <div class="container">
         <div class="quote-card">
-            <h1>Request a <span>Free Quote</span></h1>
-            <p>Fill out the quick project intake form below with your business details and goals, or reach out directly by phone or email.</p>
+            <h1>Request a <span>Free Mockup</span></h1>
+            <p>Fill out the quick project intake form below with your business details and goals, or reach out directly by phone or email. Mention whether you want a free homepage mockup, a starter site, a complete business site, or a rebuild.</p>
 
             <div class="contact-info-box">
                 <p><strong>Phone:</strong> <a href="tel:6153624755">(615) 362-4755</a></p>
                 <p><strong>Email:</strong> <a href="mailto:Anthonyladd5150@Gmail.com">Anthonyladd5150@Gmail.com</a></p>
-                <p><strong>Location:</strong> Gallatin, TN</p>
+                <p><strong>Location:</strong> Gallatin, TN — serving Middle Tennessee</p>
             </div>
 
             <div class="form-wrapper">
-                <iframe class="form-frame" src="https://docs.google.com/forms/d/e/1FAIpQLScbcTNI2tRva3GN-QChUb93FvNBCc0S1Ah4mdYehA3KUkrdGA/viewform?embedded=true">Loading…</iframe>
+                <iframe class="form-frame" title="Ladd Web Design and Concepts project intake form" loading="lazy" src="https://docs.google.com/forms/d/e/1FAIpQLScbcTNI2tRva3GN-QChUb93FvNBCc0S1Ah4mdYehA3KUkrdGA/viewform?embedded=true">Loading…</iframe>
             </div>
+            <p class="form-fallback">Form not loading? <a href="https://docs.google.com/forms/d/e/1FAIpQLScbcTNI2tRva3GN-QChUb93FvNBCc0S1Ah4mdYehA3KUkrdGA/viewform" target="_blank" rel="noopener noreferrer">Open the intake form in a new tab</a>, or call/text <a href="tel:6153624755">(615) 362-4755</a>.</p>
         </div>
     </div>
 
@@ -198,6 +225,11 @@
         <p><strong>Ladd Web Design and Concepts</strong> &mdash; Gallatin, TN &nbsp;|&nbsp; <a href="tel:6153624755" style="color: var(--text-muted); text-decoration: none;">(615) 362-4755</a> &nbsp;|&nbsp; <a href="mailto:Anthonyladd5150@Gmail.com" style="color: var(--text-muted); text-decoration: none;">Anthonyladd5150@Gmail.com</a></p>
         <p>&copy; 2026 Ladd Web Design and Concepts. All Rights Reserved.</p>
     </footer>
+
+    <nav class="mobile-cta" aria-label="Quick contact">
+        <a href="tel:6153624755">Call Now</a>
+        <a href="mailto:Anthonyladd5150@Gmail.com?subject=Free%20Website%20Mockup%20Request">Email Me</a>
+    </nav>
 
 </body>
 </html>

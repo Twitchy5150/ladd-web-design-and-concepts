@@ -3,7 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ladd Web Design and Concepts | Custom Small Business Websites</title>
+    <title>Ladd Web Design and Concepts | Small Business Websites in Gallatin, TN</title>
+    <meta name="description" content="Hand-coded, mobile-ready websites for contractors, trades, and local businesses in Gallatin and Middle Tennessee. No bloated templates and no expensive monthly platform fees. Starter sites from $300.">
+    <meta name="theme-color" content="#0f141c">
+    <link rel="canonical" href="https://twitchy5150.github.io/ladd-web-design-and-concepts/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ladd Web Design and Concepts">
+    <meta property="og:title" content="Ladd Web Design and Concepts | Small Business Websites in Gallatin, TN">
+    <meta property="og:description" content="Fast, hand-coded websites for contractors, trades, and local businesses in Gallatin and Middle Tennessee — without expensive monthly platform fees.">
+    <meta property="og:url" content="https://twitchy5150.github.io/ladd-web-design-and-concepts/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Ladd Web Design and Concepts">
+    <meta name="twitter:description" content="Hand-coded, mobile-ready websites for Gallatin and Middle Tennessee businesses. Starter sites from $300.">
+    <!-- TODO: After buying a custom domain, update the canonical, Open Graph URL, sitemap.xml, robots.txt, and Google Business Profile. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Ladd Web Design and Concepts",
+      "description": "Hand-coded websites for contractors, trades, and local businesses.",
+      "areaServed": ["Gallatin, TN", "Middle Tennessee"],
+      "telephone": "+1-615-362-4755",
+      "email": "Anthonyladd5150@Gmail.com",
+      "url": "https://twitchy5150.github.io/ladd-web-design-and-concepts/",
+      "priceRange": "$300-$600",
+      "founder": {
+        "@type": "Person",
+        "name": "Anthony Ladd"
+      }
+    }
+    </script>
     <style>
         :root {
             --bg-main: #0f141c;
@@ -361,9 +390,44 @@
                 padding: 20px;
             }
         }
+
+        /* Upgrade additions */
+        html { scroll-behavior: smooth; }
+        a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+        .announcement { background: var(--accent); color: #062118; text-align: center; font-weight: 800; padding: 10px 16px; }
+        .trust-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; max-width: 900px; margin: 34px auto 0; }
+        .trust-strip div { background: rgba(16,185,129,.08); border: 1px solid var(--border-color); border-radius: 8px; padding: 14px 10px; color: var(--text-muted); font-size: .9em; }
+        .trust-strip strong { display: block; color: var(--accent); font-size: 1.02em; }
+        .terms-line { text-align: center; color: var(--text-muted); margin: 24px auto 0; max-width: 760px; }
+        .terms-line strong { color: var(--text-main); }
+        .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; counter-reset: process-step; }
+        .step-card { background-color: var(--bg-card); border: 1px solid var(--border-color); border-radius: 8px; padding: 26px; }
+        .step-card::before { counter-increment: process-step; content: counter(process-step); display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: var(--accent); color: #062118; font-weight: 900; margin-bottom: 14px; }
+        .step-card h3 { margin: 0 0 10px; color: var(--accent); }
+        .step-card p { margin: 0; color: var(--text-muted); }
+        .faq-list { max-width: 820px; margin: 0 auto; }
+        details { background-color: var(--bg-card); border: 1px solid var(--border-color); border-radius: 8px; padding: 18px 20px; margin: 12px 0; }
+        summary { cursor: pointer; font-weight: 800; color: var(--text-main); }
+        details p { color: var(--text-muted); margin: 12px 0 0; }
+        .about-box { background-color: var(--bg-card); border: 1px solid var(--border-color); border-left: 4px solid var(--accent); border-radius: 10px; padding: 32px; }
+        .about-box p { color: var(--text-muted); }
+        .mobile-cta { display: none; }
+        @media (max-width: 760px) { .trust-strip { grid-template-columns: 1fr 1fr; } }
+        @media (max-width: 650px) {
+            body { padding-bottom: 72px; }
+            .mobile-cta { display: grid; grid-template-columns: 1fr 1fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 200; background: rgba(11,15,21,.97); border-top: 1px solid var(--border-color); padding: 10px; gap: 10px; }
+            .mobile-cta a { text-align: center; text-decoration: none; font-weight: 900; padding: 13px 10px; border-radius: 6px; border: 1px solid var(--border-color); color: var(--text-main); }
+            .mobile-cta a:first-child { background: var(--accent); color: #062118; border-color: var(--accent); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            * { transition: none !important; }
+        }
     </style>
 </head>
 <body>
+
+    <div class="announcement">Now booking January website builds for Gallatin &amp; Middle Tennessee businesses</div>
 
     <header>
         <div class="nav-container">
@@ -372,7 +436,9 @@
                 <a href="#advantages">Why Custom</a>
                 <a href="#portfolio">Portfolio</a>
                 <a href="#packages">Packages</a>
-                <a href="contact.html">Get a Quote</a>
+                <a href="#process">Process</a>
+                <a href="#faq">FAQ</a>
+                <a href="contact.html">Free Mockup</a>
             </nav>
         </div>
     </header>
@@ -382,8 +448,14 @@
         <h1>Fast, Custom Websites Built to <span>Grow Your Business</span></h1>
         <p>No bloated templates. No expensive monthly platform fees. Ladd Web Design and Concepts builds sharp, mobile-ready websites for contractors, trades, and local businesses—complete with domain setup, intake forms, and zero-cost hosting options.</p>
         <div class="btn-group">
-            <a href="contact.html" class="btn-primary">Request a Free Quote</a>
+            <a href="contact.html" class="btn-primary">Request a Free Homepage Mockup</a>
             <a href="#portfolio" class="btn-secondary">See Recent Work</a>
+        </div>
+        <div class="trust-strip" aria-label="Why choose Ladd Web Design and Concepts">
+            <div><strong>Hand-Coded</strong>HTML, CSS &amp; JavaScript</div>
+            <div><strong>Mobile-First</strong>Built for phone searches</div>
+            <div><strong>No Platform Trap</strong>No Wix-style monthly fees</div>
+            <div><strong>Local</strong>Gallatin &amp; Middle Tennessee</div>
         </div>
     </div>
 
@@ -425,7 +497,7 @@
                     <span class="tag">Google Maps Integration</span>
                     <span class="tag">Custom Domain &amp; SSL</span>
                 </div>
-                <a href="https://twitchy5150.github.io/Elevated-Telecom-Services/" target="_blank" class="btn-secondary" style="padding: 10px 20px; font-size: 0.9em;">View Live Project &rarr;</a>
+                <a href="https://twitchy5150.github.io/Elevated-Telecom-Services/" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="padding: 10px 20px; font-size: 0.9em;">View Live Project &rarr;</a>
             </div>
         </div>
     </section>
@@ -472,7 +544,7 @@
                     <h3>Site Care &amp; Updates</h3>
                     <div class="price">$40 <span>/ month</span></div>
                     <ul>
-                        <li>Unlimited text &amp; photo swaps</li>
+                        <li>Reasonable monthly text &amp; photo updates</li>
                         <li>New project gallery additions</li>
                         <li>Form &amp; link monitoring</li>
                         <li>Domain &amp; SSL renewal checks</li>
@@ -482,18 +554,54 @@
                 <a href="contact.html" class="btn-secondary" style="text-align:center;">Add Care Plan</a>
             </div>
         </div>
+        <p class="terms-line"><strong>Simple terms:</strong> half to start, half when your site goes live. You own your domain, and custom features are quoted before work begins.</p>
+    </section>
+
+    <section id="process">
+        <div class="section-title">
+            <h2>How It Works</h2>
+            <p>From first call to live site, without the runaround.</p>
+        </div>
+        <div class="grid-4">
+            <div class="step-card"><h3>Talk</h3><p>Tell me about your business, services, service area, and what you want visitors to do.</p></div>
+            <div class="step-card"><h3>Mockup</h3><p>See a homepage direction before committing to the full build.</p></div>
+            <div class="step-card"><h3>Build</h3><p>I hand-code the site, connect your domain and forms, and check it on phone and desktop.</p></div>
+            <div class="step-card"><h3>Launch</h3><p>Your site goes live, with care-plan updates available whenever your business changes.</p></div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="section-title">
+            <h2>Common Questions</h2>
+            <p>Straight answers before you spend a dollar.</p>
+        </div>
+        <div class="faq-list">
+            <details><summary>Do I have to pay monthly platform fees?</summary><p>No. Your site is hand-coded and can use free or near-zero-cost hosting. You will still renew your own domain, usually about $15–$20 per year, and optional care-plan support is separate.</p></details>
+            <details><summary>Who owns the website and domain?</summary><p>You do. Your domain should be registered in your name, and your site files transfer to you when the final balance is paid.</p></details>
+            <details><summary>What do you need from me?</summary><p>Your services, service area, phone number, logo if you have one, and photos of your work. Phone photos are fine. I will help organize the rest.</p></details>
+            <details><summary>Can you rebuild my current website?</summary><p>Yes. If your current site is slow, outdated, or hard to use on a phone, I can rebuild it with a cleaner design and clearer calls to action.</p></details>
+            <details><summary>How do payments work?</summary><p>Half to start and half when the site goes live. Larger or custom features are quoted before work begins, so there are no surprise charges.</p></details>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="about-box">
+            <h2>Built Locally, Coded by Hand</h2>
+            <p>I’m Anthony Ladd, based in Gallatin, Tennessee. I build websites for contractors, trades, and local businesses that need a fast, professional online presence without getting locked into expensive monthly platform fees.</p>
+            <p>Every site is hand-coded with HTML, CSS, and JavaScript, checked on phones and desktops, and set up so customers can call, request a quote, or apply for a job without fighting the page.</p>
+        </div>
     </section>
 
     <section>
         <div class="contact-cta">
-            <h2>Ready to Launch or Upgrade Your Website?</h2>
-            <p>Tell me a little about your business and what you need. I will put together a clear plan and quote—no pressure, no tech jargon.</p>
+            <h2>Want to See What Your Homepage Could Look Like?</h2>
+            <p>Tell me a little about your business and what you need. I will put together a clear plan and quote—no pressure, no tech jargon. Serving Gallatin and Middle Tennessee, with remote projects considered anywhere in the U.S.</p>
             <div class="direct-contact-line">
                 Call or Text: <a href="tel:6153624755">(615) 362-4755</a> &nbsp;|&nbsp;
                 Email: <a href="mailto:Anthonyladd5150@Gmail.com">Anthonyladd5150@Gmail.com</a>
             </div>
             <div class="btn-group">
-                <a href="contact.html" class="btn-primary">Request a Free Quote</a>
+                <a href="contact.html" class="btn-primary">Request a Free Mockup</a>
                 <a href="mailto:Anthonyladd5150@Gmail.com?subject=Website%20Quote%20Request" class="btn-secondary">Send Direct Email</a>
             </div>
         </div>
@@ -503,6 +611,11 @@
         <p><strong>Ladd Web Design and Concepts</strong> &mdash; Gallatin, TN &nbsp;|&nbsp; <a href="tel:6153624755" style="color: var(--text-muted); text-decoration: none;">(615) 362-4755</a> &nbsp;|&nbsp; <a href="mailto:Anthonyladd5150@Gmail.com" style="color: var(--text-muted); text-decoration: none;">Anthonyladd5150@Gmail.com</a></p>
         <p>&copy; 2026 Ladd Web Design and Concepts. All Rights Reserved.</p>
     </footer>
+
+    <nav class="mobile-cta" aria-label="Quick contact">
+        <a href="tel:6153624755">Call Now</a>
+        <a href="contact.html">Free Mockup</a>
+    </nav>
 
 </body>
 </html>

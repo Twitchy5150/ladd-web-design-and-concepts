@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://twitchy5150.github.io/ladd-web-design-and-concepts/sitemap.xml
